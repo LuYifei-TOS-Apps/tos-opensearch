@@ -1,0 +1,33 @@
+{
+  "id": "opensearch",
+  "recipe": "opensearch-v1",
+  "version": "3.10.1.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-opensearch#readme",
+  "official": "https://opensearch.org/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "OpenSearch",
+      "auth": "OpenSearch Project contributors",
+      "descript": "Index and query documents with the single-node OpenSearch REST API.",
+      "important": "The API listens on port 19219. Retrieve the generated password before connecting.",
+      "release_note": "Initial TOS release based on OpenSearch 3.10.1."
+    },
+    "zh-cn": {
+      "name": "OpenSearch",
+      "auth": "OpenSearch 项目贡献者",
+      "descript": "使用单节点 OpenSearch REST API 建立索引并检索文档。",
+      "important": "API 使用 19219 端口，首次连接需要按使用说明获取初始口令。",
+      "release_note": "基于 OpenSearch 3.10.1 的首个 TOS 版本。"
+    },
+    "zh-hk": {
+      "name": "OpenSearch",
+      "auth": "OpenSearch 專案貢獻者",
+      "descript": "使用單節點 OpenSearch REST API 建立索引並搜尋文件。",
+      "important": "API 使用 19219 連接埠，首次連線前請依使用說明取得初始密碼。",
+      "release_note": "以 OpenSearch 3.10.1 為基礎的首個 TOS 版本。"
+    }
+  }
+}
